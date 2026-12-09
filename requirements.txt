@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+networkx
+scipy
+scikit-learn
+sentence-transformers
+scikit-fuzzy
+groq
+iterative-stratification

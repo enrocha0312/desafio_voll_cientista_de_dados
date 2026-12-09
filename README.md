@@ -25,3 +25,8 @@
   - `etapas_pipeline.md` — Raciocínio e anotações sobre o pipeline executado.
   - `respostas.md` — Respostas às quatro perguntas do desafio.
   - `apresentacao.pdf` — Apresentação da solução.
+
+## Observações
+
+- Mantive o diretório original do meu computador no import, pois ocasionalmente o framework spyder no Anaconda costuma não ler corretamente o diretório, mas está configurado na mesma hierarquia do que foi para commit.
+- A variável de ambiente token do LLM deve ser configurado na máquina de quem executa a aplicação
